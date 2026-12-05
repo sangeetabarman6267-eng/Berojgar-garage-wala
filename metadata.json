@@ -1,0 +1,6 @@
+{
+  "name": "BEROJGAR GARAGE WALA",
+  "description": "Local motorcycle repair and periodic servicing workshop in India — engine overhaul, oil change, brake & clutch repair, tyres, electrical diagnostics, and washing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
